@@ -1,0 +1,288 @@
+body  {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #2d2d2d;
+    color: white;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    background-color: #333;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color:545454;
+}
+
+/* Hero Section */
+.hero {
+    padding: 30px 0;
+}
+
+.hero-content {
+    background-color: #3d3d3d;
+    border-radius: 30px;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.hero-text h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.download-btn {
+    display: inline-block;
+    background-color: grey;
+    color: black;
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 100px;
+    transition: background-color 0.3s;
+}
+
+.download-btn:hover {
+    box-shadow: 5px 5px 20px  rgb(255, 255, 255), -10px -10px 100px rgba(255, 255, 255, 0.5);
+
+}
+
+/* Skills Section */
+.skills {
+    padding: 60px ;
+    transform: translate(10px);
+    box-shadow: 0 0 px var(--main-color),
+    0 0 50px var(--main-color),
+    0 0 100px var(--main-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-title {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.section-subtitle {
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: #3d3d3d;
+    padding: 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.skill-card img {
+    width: 70px;
+    height: 70px;
+}
+
+.skill-card:hover{
+    background: #ffffff;
+    transform: scale(1.1);
+    transition: .3s ease;
+}
+
+/* Projects Section */
+.projects {
+    padding: 40px;
+}
+
+.project-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.project-card:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.project-info {
+    flex: 1;
+}
+
+.project-title {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.project-image {
+    flex: 1;
+    position: relative;
+}
+
+/*.project-image-main {
+    width: 100%;
+    height: 250px;
+    background-color: #3d3d3d;
+    border-radius: 10px;
+}
+
+/*.project-image-shadow {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 100%;
+    height: 250px;
+    background-color: #3d3d3d;
+    border-radius: 10px;
+    z-index: -1;
+}
+
+
+/* Contact Section */
+.contact {
+    padding: 50px ;
+    text-align: center;
+}
+
+
+
+.border-cm1 input {
+    position: relative;
+    color: #ffffff;
+    width: 500px;
+    height: 45px;
+    border-radius: 15px;
+    background-color: #2d2d2d;
+    bottom: 250px;
+    right: 400px;
+    border-bottom:  5px solid rgb(255, 255, 255);
+    border-top: 5px solid rgb(255, 255, 255);
+    border-left: 5px solid rgb(255, 255, 255);
+    border-right: 5px solid rgb(255, 255, 255);
+}
+
+.border-cm2 input {
+    position: relative;
+    color: #ffffff;
+    width: 500px;
+    height: 45px;
+    border-radius: 15px;
+    background-color: #2d2d2d;
+    bottom: 200px;
+    right: 400px;
+    border-bottom:  5px solid rgb(255, 255, 255);
+    border-top: 5px solid rgb(255, 255, 255);
+    border-left: 5px solid rgb(255, 255, 255);
+    border-right: 5px solid rgb(255, 255, 255);
+}
+
+.border-cm3 input {
+    position: relative;
+    color: #ffffff;
+    width: 500px;
+    height: 150px;
+    border-radius: 15px;
+    background-color: #2d2d2d;
+    bottom: 150px;
+    right: 400px;
+    border-bottom:  5px solid rgb(255, 255, 255);
+    border-top: 5px solid rgb(255, 255, 255);
+    border-left: 5px solid rgb(255, 255, 255);
+    border-right: 5px solid rgb(255, 255, 255);
+}
+
+.img-cm input {
+    position: relative;
+    margin-bottom:100 ;
+}
+
+
+.button-cm button:hover {
+    box-shadow: 5px 5px 20px  rgb(255, 255, 255), -10px -10px 100px rgba(255, 255, 255, 0.5);
+}
+
+.btn {
+    display: inline-block;
+    background-color: grey;
+    color: black;
+    padding: 20px 60px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: background-color 0.3s; 
+}
+
+.btn:hover {
+    background-color: white;
+}
+
+.img-cm {
+    margin-left: 200px; 
+}
+
+.sosial-icone {
+  display: flex;
+  justify-content: baseline;
+  align-items: center;
+ 
+}
+
+.social-icon a:hover {
+    box-shadow: 0 2px 45px rgb(255, 255, 255); 
+    transform: translateY(-20px); /* Efek seperti tombol ditekan */
+    transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+
+.project-image {
+ margin-left: 100px;
+} 
+
+.footer-column {
+    margin-bottom: 20px;
+    margin-right: 0;
+}
